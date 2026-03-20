@@ -1,0 +1,37 @@
+Superfone FAQ - Customer Support Knowledge Base
+
+Q: What is Superfone?
+A: Superfone is a business phone system that helps small businesses manage customer calls professionally. It provides features like IVR, call recording, team inbox, and AI-powered voice agents.
+
+Q: How do I set up my Superfone number?
+A: After signing up, go to Settings > Phone Numbers > Add Number. Choose your preferred number type (local or toll-free), select your country, and follow the on-screen steps to configure your IVR or call routing.
+
+Q: Can I use Superfone on my existing mobile phone?
+A: Yes. Superfone works on any Android or iOS smartphone. Simply download the Superfone app from the Play Store or App Store, log in with your credentials, and you are ready to receive and make business calls.
+
+Q: What is the pricing for Superfone?
+A: Superfone offers three plans: Starter at ₹999/month, Growth at ₹2499/month, and Enterprise with custom pricing. All plans include unlimited inbound calls. Outbound calls are charged per minute based on your plan.
+
+Q: Does Superfone support call recording?
+A: Yes. All calls can be automatically recorded and stored securely in the cloud. You can access recordings from the dashboard under Reports > Call Recordings. Recordings are retained for 90 days by default.
+
+Q: What is an IVR and how do I configure it?
+A: IVR (Interactive Voice Response) is an automated phone menu that greets callers and routes them to the right department or agent. To configure it, go to Settings > IVR > Create Flow. You can add welcome messages, keypress options, and routing rules.
+
+Q: How many team members can I add?
+A: The Starter plan supports up to 3 agents, Growth supports up to 15 agents, and Enterprise has no limit. You can add team members from Settings > Team > Invite Member.
+
+Q: What happens if I miss a call?
+A: Missed calls are logged in your dashboard under Inbox > Missed. You can also configure automatic SMS follow-ups or voicemail so customers are never left without a response.
+
+Q: Is there a free trial?
+A: Yes, Superfone offers a 7-day free trial with full access to all Growth plan features. No credit card is required to start the trial.
+
+Q: How do I cancel my subscription?
+A: To cancel, go to Settings > Billing > Cancel Subscription. Your number and data will remain accessible until the end of your current billing period.
+
+Q: Does Superfone integrate with CRMs?
+A: Yes. Superfone integrates natively with Zoho CRM, HubSpot, and Freshdesk. You can also connect to 3000+ apps via Zapier or use our REST API for custom integrations.
+
+Q: Is my data secure?
+A: Absolutely. Superfone uses AES-256 encryption for data at rest and TLS 1.2+ for data in transit. We are SOC 2 Type II compliant and follow GDPR guidelines for data handling.
